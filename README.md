@@ -1,18 +1,33 @@
 # Project Title -> 
-    DC-Motor-Speed-Regulation-Using-PID-Technique
+    Precision Speed Regulation of DC Motor Using PID Technique
 
-Description ->
-    DC Motor Speed Regulation Using PID Technique is a closed-loop control system that maintains the desired speed of a DC motor using a PID  controller. It continuously compares the actual speed with the set speed and adjusts the PWM signal to ensure stable, accurate, and efficient motor performance under varying load conditions.
+# Project Overview -> 
+    This project focuses on controlling the speed of a DC motor using a PID (Proportional-Integral-Derivative) controller. The PID controller ensures accurate speed regulation by minimizing steady-state error, reducing overshoot, and improving system stability.
+
+# Objectives -> 
+    - Achieve precise speed control
+    - Reduce steady-state error
+    - Improve response time
+    - Enhance system stability
 
 # Technologies Used ->
-    - PID Controller
-    - PWM (Pulse Width Modulation)
     - DC Motor
-    - L298N Motor Driver
-    
+    - PID Controller
+    - MATLAB/Simulink (if used)
+
 # Features -> 
-    - Real-time motor speed control
-    - Closed-loop feedback system
-    - Stable and accurate speed regulation
-    - Adjustable PID parameters
-    - Reduced overshoot and steady-state error
+    - Accurate speed control
+    - Stable motor operation
+    - Fast response
+    - Low overshoot
+    - Efficient performance
+
+# Project Files ->
+    - Circuit Diagram
+    - Block Diagram
+    - Project Report
+    - Images
+    - Simulation Results
+
+# Developed By ->
+    Vedika Ankale
